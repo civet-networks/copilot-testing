@@ -22,7 +22,6 @@ Graduated,Kubernetes steering,Antonio Ojea,Google,aojea,https://git.k8s.io/steer
 ,,Davanum Srinivas,Nvidia,dims,
 ,,David (Mengqi) Yu,Amazon,mengqiy,
 ,,David Ashpole,Google,dashpole,
-,,David Eads,Red Hat,deads2k,
 ,,Dawn Chen,Google,dchen1107,
 ,,Derek Carr,Red Hat,derekwaynecarr,
 ,,Divya Mohan,SUSE,divya-mohan0209,
@@ -108,6 +107,7 @@ Graduated,Prometheus,Alex Greenbank,Grafana Labs,alexgreenbank,https://prometheu
 ,,Ben Reedy,Indue Ltd,breed808,
 ,,Björn Rabenstein,Grafana Labs,beorn7,
 ,,Bryan Boreham,Grafana Labs,bboreham,
+,,David Eads,Red Hat,deads2k,
 ,,Calle Pettersson,Instabee Group,carlpett,
 ,,Callum Styan,Grafana Labs,cstyan,
 ,,Carrie Edwards,Grafana Labs,carrieedwards,
@@ -2102,5 +2102,6 @@ Sandbox,Dalec,Brian Goff,Microsoft,cpuguy83,https://github.com/project-dalec/dal
 ,,Jeremy Rickard,Microsoft,jrrickard,
 ,,Sertac Ozercan,Microsoft,sozercan,
 ,,Peter Engelbert,Microsoft,pmengelbert,
+
 
 
